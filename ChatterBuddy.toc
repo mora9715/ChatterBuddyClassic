@@ -1,0 +1,11 @@
+## Interface: 11508
+## Title: ChatterBuddy
+## Notes: Speak random phrases on attack, heal, buff, and resurrect.
+## Author: yevhen
+## Version: 1.0.0
+## SavedVariables: ChatterBuddyDB
+
+Defaults.lua
+Detection.lua
+Core.lua
+UI.lua
